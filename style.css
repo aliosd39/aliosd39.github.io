@@ -310,37 +310,26 @@ button {
     align-items: center;
 }
 
-.hero-blob {
-    width: 350px;
-    height: 350px;
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
-    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    animation: blob-animation 8s ease-in-out infinite;
-    box-shadow: 0 0 60px rgba(0, 180, 216, 0.3);
-}
 
-@keyframes blob-animation {
-    0%, 100% {
-        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
-    }
-    50% {
-        border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
-    }
-}
+
+
 
 .hero-avatar {
-    width: 280px;
-    height: 280px;
-    background: var(--bg-secondary);
+    width:200px;
+    height: 200px;
     border-radius: 50%;
+    overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 4px solid var(--bg-color);
 }
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 
 .avatar-text {
     font-size: 80px;
@@ -1169,3 +1158,4 @@ button {
         font-size: var(--font-size-sm);
     }
 }
+
